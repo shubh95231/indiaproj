@@ -8,7 +8,7 @@ pipeline {
     stage('Checkout Code') {
       steps {
         echo 'Pulling from Github'
-        git branch: 'main', credentialsId: 'mygithubcred', url: 'https://gitlab.rpsconsulting.in/Jan1user492/indiaproj.git'
+        git branch: 'main', credentialsId: 'mygithubcred', url: 'https://github.com/shubh95231/indiaproj.git'
       }
     }
     stage('Test Code') {
